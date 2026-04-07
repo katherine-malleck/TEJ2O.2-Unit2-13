@@ -6,7 +6,7 @@
 */
 
 // Initialize the Neopixel strip on Pin 0 with 4 LEDs
-let strip = neopixel.create(DigitalPin.P0, 4, NeoPixelMode.RGB)
+const strip = neopixel.create(DigitalPin.P0, 4, NeoPixelMode.RGB)
 let count = 0
 
 input.onButtonPressed(Button.A, function () {
